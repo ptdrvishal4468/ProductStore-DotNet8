@@ -1,0 +1,15 @@
+# Build Results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Database local files
+*.mdf
+*.ldf
+
+# Environment specific
+.env
